@@ -7,7 +7,7 @@
 **Скачивает видео и звук по ссылкам и превращает речь в текст — прямо на вашем Mac.**<br>
 Записи никуда не отправляются: распознавание работает без интернета.
 
-[![Скачать для Mac](https://img.shields.io/badge/Скачать_для_Mac-2.5.0-2f6fe4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/xbumixx-code/transcribe/releases/latest)
+[![Скачать для Mac](https://img.shields.io/badge/Скачать_для_Mac-2.5.1-2f6fe4?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/xbumixx-code/transcribe/releases/latest)
 
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white)
 ![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-M1_и_новее-111)
@@ -97,6 +97,7 @@ https://rutube.ru/video/...
 
 Полная история — в [CHANGELOG.md](CHANGELOG.md) и на странице [Releases](https://github.com/xbumixx-code/transcribe/releases).
 
+**2.5.1** — загрузка МТС Линк не зависает, в записи видна одна основная камера, каждая диктовка сохраняется в истории.<br>
 **2.5.0** — диктовка голосом в любой программе (⌥Space), окно «Что нового» после обновления.<br>
 **2.4.0** — перевод прямо в программе (TranslateGemma 4B, без Ollama), задача с переводом не срывается без модели, удаление ненужных моделей.<br>
 **2.3.0** — скачивание кусками по тайм-кодам, папки, справка «?» у каждой кнопки, обновление в один клик, подробный итог каждой задачи, понятный установщик.<br>
